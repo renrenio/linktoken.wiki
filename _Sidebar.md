@@ -1,4 +1,4 @@
 * **[首页](/daxiongYang/renren-fast-vue/wiki)**
 * **[开始 & 安装](/daxiongYang/renren-fast-vue/wiki/Getting-started)**
 * **[布局 & 主题](/daxiongYang/renren-fast-vue/wiki/Layout-theme)**
-* **[常见问题](/daxiongYang/renren-fast-vue/wiki/faq)**
+* **[常见问题](/daxiongYang/renren-fast-vue/wiki/FAQ)**
