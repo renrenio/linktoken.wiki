@@ -1,4 +1,4 @@
-* **[首页](/nuysoft/Mock/wiki)**
+* **[首页](daxiongYang/renren-fast-vue/wiki)**
 * **[开始 & 安装](/nuysoft/Mock/wiki/Getting-Started)**
 * **[语法规范](/nuysoft/Mock/wiki/Syntax-Specification)**
 * **[Mock.mock()](/nuysoft/Mock/wiki/Mock.mock())**
