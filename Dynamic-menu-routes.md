@@ -6,7 +6,7 @@
 
 - 值为```/sys/user```自动映射对于文件目录为```src/views/modules/[sys/user.vue]```文件
 - 值项为```/job/schedule```自动映射对于文件目录为```src/views/modules/[job/schedule.vue]```文件
-- 值项为```http://fast.demo.renren.io/```自动使用iframe访问```http://fast.demo.renren.io/```地址，也就是说只要是以http[s]?://开头时，都通过iframe访问地址，不再自动映射对应文件目录
+- 值项为```http://fast.demo.renren.io/```自动使用iframe访问```http://fast.demo.renren.io/```地址，也就是说**只要是以http[s]?://开头时，都通过iframe访问地址**，不再自动映射对应文件目录
 
 
 #### 如何确定新增／修改菜单路由是否映射成功？
