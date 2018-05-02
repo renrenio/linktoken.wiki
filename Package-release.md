@@ -15,17 +15,3 @@ npm run build --uat
 # 构建生产环境
 npm run build --prod
 ```
-
-#### 常见问题
-
-- 构建生成后，发布需要上传哪些文件？
-
-renren-fast-vue/dist目录下：180307（静态资源，由当前日期动态生成文件夹名）、config（配置文件）、index.html
-
-- 构建生成后，如何动态配置CDN静态资源？
-
-修改renren-fast-vue/dist/config/index.js目录文件中window.SITE_CONFIG.cdnUrl = '静态资源cdn地址' + window.SITE_CONFIG.staticFileName
-
-- 构建生成后，如何动态切换新旧版本？
-
-修改renren-fast-vue/dist/config/index.js目录文件中window.SITE_CONFIG.staticFileName = '180307（静态资源文件夹名称）'
