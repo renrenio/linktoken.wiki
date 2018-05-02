@@ -74,4 +74,4 @@ const router = new Router({
 
 # 菜单路由
 
-之前版本的菜单路由都需要手动在```router/index.js``文件中添加，这次新版本提供通过菜单管理统一管理访问路由，自动映射对应文件目录组件(配合[代码生成器](http://git.oschina.net/renrenio/renren-generator)开发更愉快哦)。具体请点击移步[动态菜单路由](/daxiongYang/renren-fast-vue/wiki/Dynamic-menu-routes)。
+之前版本的菜单路由都需要手动在```router/index.js```文件中添加，这次新版本提供通过菜单管理统一管理访问路由，自动映射对应文件目录组件（配合[代码生成器](http://git.oschina.net/renrenio/renren-generator)开发更愉快哦）。具体请点击移步[动态菜单路由](/daxiongYang/renren-fast-vue/wiki/Dynamic-menu-routes)。
