@@ -49,7 +49,10 @@ renren-fast-vue基于vue、element-ui构建开发，实现renren-fast后台管�
 本项目已经通过vue-cli脚手架为你生产完整的开发框架（有根据业务需求做调整修改），下面是整个项目的目录结构。
 
 ```bash
-
+├── dist                       // 构建打包生成部署文件
+│   ├── 1805021549             // 静态资源（18年05月03日15时49分）
+│   ├── config                 // 配置
+│   ├── index.html             // index.html入口
 ├── build                      // 构建相关  
 ├── config                     // 构建配置相关
 ├── src                        // 源代码
@@ -118,4 +121,5 @@ npm run dev
 ```
 
 启动完成后会自动打开浏览器访问 [http://localhost:8001]()，你看到下面的页面就代表成功了。
-![demo-screenshot_01](https://github.com/daxiongYang/renren-fast-vue/blob/master/screenshot_01.png)
+
+![demo-screenshot_01](https://github.com/daxiongYang/renren-fast-vue/blob/master/demo-screenshot/01.png)
