@@ -46,7 +46,7 @@ renren-fast-vue基于vue、element-ui构建开发，实现renren-fast后台管�
 
 # 目录结构
 
-本项目已经通过vue-cli脚手架为你生产完整的开放框架（根据业务需求做调整修改），下面是整个项目的目录结构。
+本项目已经通过vue-cli脚手架为你生产完整的开发框架（有根据业务需求做调整修改），下面是整个项目的目录结构。
 
 ```bash
 
@@ -116,3 +116,6 @@ cnpm install
 # 启动服务
 npm run dev
 ```
+
+启动完成后会自动打开浏览器访问 http://localhost:8001，你看到下面的页面就代表成功了。
+![demo-screenshot_01](https://github.com/daxiongYang/renren-fast-vue/blob/master/demo-screenshot/01.png)
