@@ -117,5 +117,5 @@ cnpm install
 npm run dev
 ```
 
-启动完成后会自动打开浏览器访问 [http://localhost:8001]，你看到下面的页面就代表成功了。
+启动完成后会自动打开浏览器访问 [http://localhost:8001]()，你看到下面的页面就代表成功了。
 ![demo-screenshot_01](https://github.com/daxiongYang/renren-fast-vue/blob/master/screenshot_01.png)
