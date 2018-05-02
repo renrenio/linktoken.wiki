@@ -1,1 +1,1 @@
-Welcome to the renren-fast-vue wiki!
+欢迎来到 renren-fast-vue 1.2.0 Wiki!
