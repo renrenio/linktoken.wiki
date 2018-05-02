@@ -59,6 +59,10 @@ const router = new Router({
 })
 ```
 
-同时，主入口路由提供meta对象2个属性设置路由展示方式，```isTab```: 是否通过tab展示内容，```iframeUrl```: 是否通过iframe嵌套展示内容。
+同时，主入口路由提供meta对象2个属性设置路由展示方式。
+
+```isTab```: 是否通过tab展示内容
+
+```iframeUrl```: 是否通过iframe嵌套展示内容
 
 > 如需要通过iframe嵌套展示内容, 但不通过tab打开, 请自行创建组件使用iframe处理!
