@@ -4,14 +4,14 @@
 
 #### 这里需特别注意，在通过左侧边栏菜单管理，操作新增／修改[菜单路由]项，进行自动映射对应文件目录组件时的规则，规则如下：
 
-- 值为```/sys/user```自动映射对于文件目录为```src/views/modules/[sys/user.vue]```文件
-- 值项为```/job/schedule```自动映射对于文件目录为```src/views/modules/[job/schedule.vue]```文件
-- 值项为```http://fast.demo.renren.io/```自动使用iframe访问```http://fast.demo.renren.io/```地址，也就是说**只要是以http[s]?://开头时，都通过iframe访问地址**，不再自动映射对应文件目录
+- 值为```/sys/user```自动映射对应文件目录为```src/views/modules/[sys/user.vue]```文件
+- 值项为```/job/schedule```自动映射对应文件目录为```src/views/modules/[job/schedule.vue]```文件
+- 值项为```http://fast.demo.renren.io/```自动使用iframe访问```http://fast.demo.renren.io/```地址，也就是说**只要是以http[s]?://开头时，都通过iframe访问地址**，不再自动映射
 
 
 #### 如何确定新增／修改菜单路由是否映射成功？
 
-所有的动态菜单路由都会保存在```sessionStorage[dynamicMenuRoutes]```属性中，同时输出在浏览器控制台
+所有的动态菜单路由都会保存在```sessionStorage['dynamicMenuRoutes']```属性中，同时输出在浏览器控制台
 ```
 !<-------------------- 动态(菜单)路由 s -------------------->
 数据对象
