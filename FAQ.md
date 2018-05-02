@@ -28,4 +28,4 @@
 &nbsp;
 
 ### 构建生成后，如何动态切换新旧版本？
-1. 修改```/dist/config/index.js```目录文件中``` window.SITE_CONFIG['version'] = '旧版本号';```
+修改```/dist/config/index.js```目录文件中``` window.SITE_CONFIG['version'] = '旧版本号';```
