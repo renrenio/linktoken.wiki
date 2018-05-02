@@ -7,8 +7,7 @@
 
 > 对应代码在 [src/views/main.vue](https://github.com/daxiongYang/renren-fast-vue/blob/master/src/views/main.vue)
 
-```renren-vue-fast```中除去```404```、```login```页面，其它页面都是基于这个布局的。
-这里我把未使用整体布局的路由称为“全局路由”放在```globalRoutes```常量中，使用整体布局的路由称为“主入口路由”放在```mainRoutes```常量的```children```属性中。
+```renren-vue-fast```中除去```404```、```login```页面，其它页面都是基于这个布局的。这里我将无需嵌套上左右整体布局的路由称为“全局路由”放在```globalRoutes```常量中，需嵌套上左右整体布局的路由称为“主入口路由”放在```mainRoutes```常量的```children```属性中。
 
 > 对应代码在 [src/router/index.js](https://github.com/daxiongYang/renren-fast-vue/blob/master/src/router/index.js)
 
@@ -59,3 +58,7 @@ const router = new Router({
   routes: globalRoutes.concat(mainRoutes)
 })
 ```
+
+同时，主入口路由提供meta对象2个属性设置路由展示方式，```isTab```: 是否通过tab展示内容，```iframeUrl```: 是否通过iframe嵌套展示内容。
+
+> 如需要通过iframe嵌套展示内容, 但不通过tab打开, 请自行创建组件使用iframe处理!
