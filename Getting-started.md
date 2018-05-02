@@ -2,13 +2,6 @@
 
 renren-fast-vue基于vue、element-ui构建开发，实现renren-fast后台管理前端功能，提供一套更优的前端解决方案。
 
-# 获取帮助
-- 官方社区：[renren.io](http://www.renren.io/)
-- 前端Git地址：[github.com/daxiongYang/renren-fast-vue](github.com/daxiongYang/renren-fast-vue)
-- 后台Git地址：[git.oschina.net/renrenio/renren-fast](git.oschina.net/renrenio/renren-fast)
-- 代码生成器：[git.oschina.net/renrenio/renren-generator](git.oschina.net/renrenio/renren-generator)
-- 如需关注项目最新动态，请Watch、Star项目，同时也是对项目最好的支持
-
 # 功能
 
 ```
@@ -124,3 +117,10 @@ npm run dev
 启动完成后会自动打开浏览器访问 [http://localhost:8001]()，你看到下面的页面就代表成功了。
 
 ![demo-screenshot_01](https://github.com/daxiongYang/renren-fast-vue/blob/master/demo-screenshot/01.png)
+
+# 获取帮助
+- 官方社区：[renren.io](http://www.renren.io/)
+- 前端Git地址：[github.com/daxiongYang/renren-fast-vue](github.com/daxiongYang/renren-fast-vue)
+- 后台Git地址：[git.oschina.net/renrenio/renren-fast](git.oschina.net/renrenio/renren-fast)
+- 代码生成器：[git.oschina.net/renrenio/renren-generator](git.oschina.net/renrenio/renren-generator)
+- 如需关注项目最新动态，请Watch、Star项目，同时也是对项目最好的支持
