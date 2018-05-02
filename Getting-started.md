@@ -119,6 +119,6 @@ npm run dev
 # 获取帮助
 - 官方社区：[renren.io](http://www.renren.io/)
 - 前端Git地址：[github.com/daxiongYang/renren-fast-vue](github.com/daxiongYang/renren-fast-vue)
-- 后台Git地址：[git.oschina.net/renrenio/renren-fast](git.oschina.net/renrenio/renren-fast)
-- 代码生成器：[git.oschina.net/renrenio/renren-generator](git.oschina.net/renrenio/renren-generator)
+- 后台Git地址：[git.oschina.net/renrenio/renren-fast](https://gitee.com/renrenio/renren-fast)
+- 代码生成器：[git.oschina.net/renrenio/renren-generator](https://gitee.com/renrenio/renren-generator)
 - 如需关注项目最新动态，请Watch、Star项目，同时也是对项目最好的支持
