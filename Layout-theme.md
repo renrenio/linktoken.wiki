@@ -75,3 +75,22 @@ const router = new Router({
 # 菜单路由
 
 之前版本的菜单路由都需要手动在```router/index.js```文件中添加，这次新版本提供通过菜单管理统一管理访问路由，自动映射对应文件目录组件（配合[代码生成器](http://git.oschina.net/renrenio/renren-generator)开发更愉快哦）。具体请点击移步[动态菜单路由](/daxiongYang/renren-fast-vue/wiki/Dynamic-menu-routes)。
+
+
+# 主题定制
+
+提供12套颜色主题，进行element-ui和整站主题切换。具体切换方法如下：
+
+1. 修改[/src/element-ui-theme/index.js](https://github.com/daxiongYang/renren-fast-vue/blob/master/src/element-ui-theme/index.js)文件中```import './element-[#17b3a3]/index.css'```[]中括号中的值，值可以在同文件中```list```属性中取即可。**（注意：这里只是修改element-ui组件主题）**
+2. 修改[/src/assets/scss/_variables.scss](https://github.com/daxiongYang/renren-fast-vue/blob/master/src/assets/scss/_variables.scss)文件中```$--color-primary: [#17b3a3];```[]中括号中的值，值与第一步值同步即可。**（注意：这里只是修改站点主题，不包括element-ui组件主题）**
+
+主题定制具体实现方法是：
+
+1. 先通过element-ui官方提供的[在线主题生成工具](https://elementui.github.io/theme-chalk-preview/#/zh-CN)，进行切换主题色，再下载解压文件（保留```fonts目录中文件和index.css即可```）放置```/src/element-ui-theme/```目录中，使用同目录中的```index.js```进行统一配置管理。
+2. 再设置修改站点主题，使整站主题色统一一致。
+
+> 之所以放弃之前直接在项目中通过```scss```一站式设置主题，是因为开发时编译太慢！同时按需求加载组件的css文件并没有比现在的```index.css```文件小多少kb（主要大小还是在js文件上）。考虑到大部分一个站配置一个主题色后，不会频繁修改！
+
+> 网上查阅也有通过打包插件，对```css```添加父级```id or class```进行主题切换的，但是这样就相当于12套皮肤，需要将12个```index.css```进行合并打包发布，那文件岂不是太大了！这样的需求暂不考虑！
+
+**总之主题定制这块，还需要多花心思优化改进！**
