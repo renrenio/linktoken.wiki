@@ -9,9 +9,9 @@
 
 ```renren-vue-fast```中除去```404```、```login```页面，其它页面都是基于这个布局的。这里我将
 
-1. 无需嵌套上左右整体布局的路由称为“全局路由”放在```globalRoutes```常量中，
+- 无需嵌套上左右整体布局的路由称为“全局路由”放在```globalRoutes```常量中，
 
-2. 需嵌套上左右整体布局的路由称为“主入口路由”放在```mainRoutes```常量的```children```属性中。
+- 需嵌套上左右整体布局的路由称为“主入口路由”放在```mainRoutes```常量的```children```属性中。
 
 > 对应代码在 [src/router/index.js](https://github.com/daxiongYang/renren-fast-vue/blob/master/src/router/index.js)
 
@@ -70,3 +70,8 @@ const router = new Router({
 ```iframeUrl```: 是否通过iframe嵌套展示内容
 
 > 如需要通过iframe嵌套展示内容, 但不通过tab打开, 请自行创建组件使用iframe处理!
+
+
+# 菜单路由
+
+之前版本的菜单路由都需要手动在```router/index.js``文件中添加，这次新版本提供通过菜单管理统一管理访问路由，自动映射对应文件目录组件(配合[代码生成器](http://git.oschina.net/renrenio/renren-generator)开发更愉快哦)。具体请点击移步[动态菜单路由](/daxiongYang/renren-fast-vue/wiki/Dynamic-menu-routes)。
