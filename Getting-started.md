@@ -20,7 +20,6 @@ renren-fast-vue基于vue、element-ui构建开发，实现renren-fast后台管�
 - 数据切换，通过mock配置对接口数据／mock模拟数据进行切换
 - 发布时，可动态配置CDN静态资源／切换新旧版本
 - 更多，持续迭代中...
-
 ```
 
 # 技术栈
@@ -71,7 +70,6 @@ renren-fast-vue基于vue、element-ui构建开发，实现renren-fast后台管�
 ├── favicon.ico                // favicon图标
 ├── index.html                 // html模板
 └── package.json               // package.json
-
 ```
 
 # 安装
