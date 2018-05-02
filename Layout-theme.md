@@ -7,7 +7,11 @@
 
 > 对应代码在 [src/views/main.vue](https://github.com/daxiongYang/renren-fast-vue/blob/master/src/views/main.vue)
 
-```renren-vue-fast```中除去```404```、```login```页面，其它页面都是基于这个布局的。这里我将无需嵌套上左右整体布局的路由称为“全局路由”放在```globalRoutes```常量中，需嵌套上左右整体布局的路由称为“主入口路由”放在```mainRoutes```常量的```children```属性中。
+```renren-vue-fast```中除去```404```、```login```页面，其它页面都是基于这个布局的。这里我将
+
+1. 无需嵌套上左右整体布局的路由称为“全局路由”放在```globalRoutes```常量中，
+
+2. 需嵌套上左右整体布局的路由称为“主入口路由”放在```mainRoutes```常量的```children```属性中。
 
 > 对应代码在 [src/router/index.js](https://github.com/daxiongYang/renren-fast-vue/blob/master/src/router/index.js)
 
