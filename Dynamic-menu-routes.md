@@ -11,6 +11,16 @@
 
 #### 如何确定新增／修改菜单路由是否映射成功？
 
+所有的动态菜单路由都会保存在```sessionStorage[dynamicMenuRoutes]```属性中，同时输出在浏览器控制台
+```
+!<-------------------- 动态(菜单)路由 s -------------------->
+数据对象
+!<-------------------- 动态(菜单)路由 s -------------------->
+```
+1. 先查看```dynamicMenuRoutes```每一项中的```meta: { iframeUrl: '' }```属性，如果```iframeUrl === ''```，那么就会自动映射对应文件目录。如果```iframeUrl !== ''```就会通过iframe访问地址，无需查看第二步。
+
+2. 再查看```dynamicMenuRoutes```每一项中的```component: null```属性，如果```component === null ```，那么就是自动映射对应文件目录```失败```。如果```component !== null```自动映射对应文件目录```成功```。
+
 
 > 对应代码在 [src/router/index.js](https://github.com/daxiongYang/renren-fast-vue/blob/master/src/router/index.js)
 
