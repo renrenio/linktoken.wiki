@@ -74,29 +74,7 @@ renren-fast-vue基于vue、element-ui构建开发，实现renren-fast后台管�
 
 # 安装
 
-安装过程中，可能会出现安装过慢、报错等情况，请尝试以下3种方式（优先级别 1 > 2 > 3）：
-
-```bash
-# 克隆项目
-git clone https://github.com/daxiongYang/renren-fast-vue.git
-
-# 安装依赖
-npm install
-
-# 启动服务
-npm run dev
-```
-
-```bash
-# 克隆项目
-git clone https://github.com/daxiongYang/renren-fast-vue.git
-
-# 安装依赖
-npm install --registry=https://registry.npm.taobao.org
-
-# 启动服务
-npm run dev
-```
+安装过程中，可能会出现安装过慢、报错等情况，请尝试以下2种方式：
 
 ```bash
 # 克隆项目
@@ -107,6 +85,17 @@ git clone https://github.com/daxiongYang/renren-fast-vue.git
 npm install -g cnpm --registry=https://registry.npm.taobao.org
 # 2
 cnpm install
+
+# 启动服务
+npm run dev
+```
+
+```bash
+# 克隆项目
+git clone https://github.com/daxiongYang/renren-fast-vue.git
+
+# 安装依赖
+npm install
 
 # 启动服务
 npm run dev
